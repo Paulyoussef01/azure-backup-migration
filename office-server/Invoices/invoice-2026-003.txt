@@ -1,0 +1,4 @@
+Cedar Logistics - sample data
+Invoice 2026-003
+Customer: Sample Foods
+Total: 2,410.00 USD

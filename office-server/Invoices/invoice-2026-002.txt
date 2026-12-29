@@ -1,0 +1,4 @@
+Cedar Logistics - sample data
+Invoice 2026-002
+Customer: Demo Stores
+Total: 830.00 USD

@@ -1,0 +1,21 @@
+Azure Site Recovery test failover, exported from Azure (IDs left out)
+
+VM: vm-files01-test | swedencentral | zone 2 | Standard_D2ls_v5 | Provisioning succeeded, VM running
+
+Job: Test failover | Failed | 2026-12-29T20:57:02.4548419Z -> 2026-12-29T21:18:12Z (UTC)
+   Prerequisites check for test failover: Succeeded
+   Create test virtual machine: Succeeded
+   Preparing the virtual machine: Failed
+   Start the virtual machine: Other
+Job: Test failover | Cancelled | 2026-12-29T21:33:27.3496111Z -> 2026-12-29T21:36:14Z (UTC)
+   Prerequisites check for test failover: Succeeded
+   Create test virtual machine: Succeeded
+   Preparing the virtual machine: Cancelled
+   Start the virtual machine: Other
+Job: Test failover | Succeeded | 2026-12-29T21:37:18.0487395Z -> 2026-12-29T21:40:04Z (UTC)
+   Prerequisites check for test failover: Succeeded
+   Create test virtual machine: Succeeded
+   Preparing the virtual machine: Succeeded
+   Start the virtual machine: Succeeded
+
+orders.txt on the recovered VM, SHA-256: beab451ab6e84358faa4c2f126eaa792ceecbb3a9bff9113337bd05ae345f9c9 (checked 23:40 Beirut time on 29 December, same as the original)

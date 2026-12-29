@@ -1,0 +1,4 @@
+Cedar Logistics - sample data
+Invoice 2026-001
+Customer: Example Trading
+Total: 1,250.00 USD

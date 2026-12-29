@@ -1,0 +1,2 @@
+Cedar Logistics - sample data
+Staff handbook: working hours are 08:00 to 17:00.
